@@ -4,6 +4,8 @@
 
 # dojo · 道场
 
+**What this project is.** Dojo is a research project: it extracts tacit experience, insight and failure lessons from people's heads, distills them with AI into checkable knowledge detached from its original cases, and lets that knowledge accumulate, spread and transform across a network of people — ultimately toward a "theory of theories" (究极知识; what exactly that is remains unknown). It is explicitly **not** a knowledge-management tool, and it is the dual of Superindividual: the knowledge library is the subject, Agents are derived on demand and retire after use. The implementation on `master` is a deliberately small proof of concept — single person, no UI, CLI + SQLite — and that scope describes the current implementation, not the project: the cross-person public knowledge network remains the goal, and the library holds exactly one real person's record so far.
+
 A local, no-UI CLI and SQLite proof of concept for keeping ideas, experience claims, counterexamples and unknowns as traceable discussion candidates — with their source, their boundary, and the version they replaced.
 
 **dojo records what was said and on what basis, and refuses to grade it true: `confirm` only means "worth retrieving", every rewrite keeps the version it replaced, and a claim whose only source is the session that wrote it is never broadcast back as corroboration.**
@@ -348,7 +350,7 @@ python3 -m compileall -q dojo tests        # syntax check across the tree
 sh scripts/storage-smoke.sh                # end-to-end CLI walk in a temp directory
 ```
 
-Development conventions and the full layered documentation index are in [`docs/README.md`](docs/README.md); collaboration boundaries (single maintainer, no UI, no scope invented from the draft) are in [`AGENTS.md`](AGENTS.md).
+Development conventions and the full layered documentation index are in [`docs/README.md`](docs/README.md); the project entry, collaboration boundaries and current state are in [`AGENTS.md`](AGENTS.md).
 
 ## Contributing
 
@@ -370,7 +372,7 @@ Read [`CONTRIBUTING.md`](CONTRIBUTING.md). In short: this is a scope-disciplined
 
 - The M2 distillation list now has an [offline, full CLI walk](docs/evidence/2026-11-28-m2-distill/README.md): approved snapshots, lexical neighbours, exact user excerpts, and optional model classification proposals. Real-model classification quality and the user's review remain open.
 - The experimental harness and the tension-convergence probe are specified but not run; `docs/probe/notes/` holds zero notes.
-- There is exactly one real person's record. The cross-person promise of a shared database of "dao" has no cross-person evidence yet; until a second person's material lands, read this as one person's thought organizer, not as humanity's dao.
+- There is exactly one real person's record. The cross-person promise of a shared database of "dao" has no cross-person evidence yet; until a second person's material lands, the cross-person public knowledge network stays a goal, not the state — the project's aim is unchanged, and the single-person proof of concept on this branch is the scope of the implementation, not the goal.
 - Not built and not planned near-term: UI, server, login, social features, rankings, feeds, billing, multi-node federation.
 
 The direction, if the loop survives contact with more than one person: a claim arrives stripped of the occasion it came from but carrying its boundary, its counterexample and the author of each part — so a stranger facing a real decision gets the method with its conditions attached, disagreement produces a new version instead of a deletion, and nothing is graded true by repetition.

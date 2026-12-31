@@ -24,6 +24,8 @@
 | `dojo/pipe/passes/` | 单个处理步骤，独立模块，只认输入输出契约 | N7 |
 | `dojo/net/` | 广播与检索面（现有 `search` 的扩展位） | N5 |
 
+注：表中 `dojo/leaf/`、`dojo/pipe/passes/`、`dojo/net/` 是历史设计，当前代码里没有这些独立模块（实现见 `dojo/` 下的 `discuss.py`、`pipeline.py`、`search.py` 等）。
+
 依赖方向：`leaf` 与 `pipe` 都依赖 `store`，`net` 依赖 `store`；`leaf` 不直接依赖 `pipe`，只通过写入结论触发管线。
 
 ## 3. 谈话的艺术（叶子 agent 的引导梯子）
