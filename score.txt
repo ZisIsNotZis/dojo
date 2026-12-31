@@ -1,0 +1,10 @@
+1 total {'direct_tokens': 11817, 'audit_tokens': 16099, 'single': 0, 'labeled': 94, 'items': 120, 'invalid': 0, 'unverified': 3, 'raw': 120, 'numeric': 120, 'numeric_harm': 0, 'numeric_help': 0, 'reader': 120, 'reader_harm': 0, 'reader_help': 0, 'both': 120, 'both_harm': 0, 'both_help': 0, 'shifted': 100, 'shifted_ok': 0, 'shifted_verified': 94}
+2 学校科学实验室课前准备 1 护目镜发放簿 28 28 None 28
+2 学校科学实验室课前准备 1 电子秤校验卡 4 4 None 4
+2 学校科学实验室课前准备 1 试管架点收单 7 7 None 7
+2 学校科学实验室课前准备 1 实验记录本领用单 32 32 None 32
+2 学校科学实验室课前准备 1 试剂瓶标签核对表 10 10 None 10
+2 学校科学实验室课前准备 1 显微镜搬运签收单 6 6 None 6
+2 学校科学实验室课前准备 1 安全出口巡查表 3 3 None 3
+2 学校科学实验室课前准备 1 电池盒备料卡 48 48 None 48
+2 total {'direct_tokens': 13487, 'audit_tokens': 14563, 'single': 0, 'labeled': 94, 'items': 120, 'invalid': 0, 'unverified': 3, 'raw': 120, 'numeric': 120, 'numeric_harm': 0, 'numeric_help': 0, 'reader': 112, 'reader_harm': 8, 'reader_help': 0, 'both': 120, 'both_harm': 0, 'both_help': 0, 'shifted': 100, 'shifted_ok': 0, 'shifted_verified': 94}
